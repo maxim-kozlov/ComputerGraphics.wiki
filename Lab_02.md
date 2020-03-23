@@ -1,0 +1,1 @@
+![](https://github.com/maxim-kozlov/ComputerGraphics/blob/master/Lab_02/Task2.jpg)
